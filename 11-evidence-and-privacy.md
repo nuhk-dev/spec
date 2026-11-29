@@ -101,6 +101,9 @@ Sharing MUST be recorded in the chain of custody (NUHK-EVP-003).
 
 The following principles apply across the system:
 
+- **Local by default.** The system belongs to the people who run it, is local to
+  them and works on their behalf. Placing parts elsewhere is an extension they
+  choose (NUHK-CAP-004).
 - **Least access.** An account or device sees only what its permissions allow
   (NUHK-SEC-003).
 - **Minimisation.** Recognition is off by default; masks are available; audio

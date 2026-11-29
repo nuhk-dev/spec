@@ -33,6 +33,9 @@ below, and those in later chapters, give them force.
 The project is named **Nuhk**, Estonian for a spook. The public tagline is
 **"Your own spook, working for you."**
 
+Nuhk is local by default. A hybrid deployment is an extension of that, not a
+replacement for it (NUHK-CAP-004).
+
 Branding, documentation and person-facing text MUST NOT present the system as
 covert surveillance of other people.
 

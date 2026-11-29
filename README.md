@@ -12,7 +12,7 @@ components that meet only through versioned APIs and events. It is designed
 to run on ordinary, inexpensive hardware, including second-hand servers and
 older accelerators, and to keep working when parts of it fail.
 
-The name is Estonian for a spook. This one is yours, and works for you.
+The name is Estonian for a spook. This one is yours. It is local by default, and it works on your behalf.
 
 ## Status
 
