@@ -87,6 +87,24 @@ report success until that test passes.
 The keys MUST be re-exportable after they change. The recovery file is also
 what makes a rebuilt boot disk recover footage (NUHK-REC-008).
 
+## Secrets
+
+### NUHK-SEC-007 — A secure secret store
+
+Nuhk MUST keep secrets in a secure store. Secrets include camera passwords,
+notification channel credentials, signing keys, and the credentials components
+use for the database and the bus.
+
+A component MUST be able to read only the secrets it needs. Every read and
+change MUST be recorded in the chain of custody (NUHK-EVP-003). A secret MUST
+NOT appear in settings, the configuration repository, an event, a log or an
+interface; settings refer to a secret by name.
+
+Recording MUST NOT stop because the store is unavailable. The store MUST be
+recoverable with the recovery material (NUHK-SEC-005).
+
+The product is **Undecided** (chapter 14).
+
 ## Database failure
 
 ### NUHK-SEC-006 — Every component survives a database failover

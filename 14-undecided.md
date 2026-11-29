@@ -26,6 +26,8 @@ choices.
   candidates (NUHK-SYS-016). Trial 1 reports.
 - **Sign-in component language and library (Open).** The language is not
   settled; the library is chosen by trial 2 (NUHK-SEC-002).
+- **Secret store product (Open).** The requirements are set (NUHK-SEC-007); the
+  product, and what opens it when a server starts, are not.
 - **Detector driver language (Open).** Python, C++, Rust, or Go over a C++
   shim. Trial 3 reports.
 - **Rust for media and control (Open).** Rust enters trial 1 on equal terms
