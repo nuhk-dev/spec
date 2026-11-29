@@ -103,7 +103,9 @@ interface; settings refer to a secret by name.
 Recording MUST NOT stop because the store is unavailable. The store MUST be
 recoverable with the recovery material (NUHK-SEC-005).
 
-The product is **Undecided** (chapter 14).
+The store is OpenBao, with its data in its own PostgreSQL database
+(NUHK-SYS-013), run as a Deployment (NUHK-SYS-009). How it is opened when a
+server starts is **Undecided** (chapter 14).
 
 ## Database failure
 
